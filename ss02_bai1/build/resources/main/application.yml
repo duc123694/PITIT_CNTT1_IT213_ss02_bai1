@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: sso2_bai1
+ai:
+openai:
+  base-url: https://generativelanguage.googleapis.com/v1beta/openai/
+  api-key: AQ.Ab8RN6IBlNtG_7vAVCouCiBXP7nC0EGeL9A8DozRFi0EC5tNow
+
+  chat:
+    model: gemini-flash-lite-latest

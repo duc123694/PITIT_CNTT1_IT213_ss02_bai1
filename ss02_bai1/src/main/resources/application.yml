@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: sso2_bai1
